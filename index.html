@@ -14,18 +14,19 @@
   <link rel="stylesheet" href="assets/book.css">
   <style>
     /* Resume list: one card per variant, PDF opens in a new tab. */
-    .cards img { grid-row: span 4; }
-    .cards .pick { font-size: .85em; color: var(--muted); }
+    .cards img { grid-row: span 3; }
     .note {
       font-size: .9em; color: var(--muted); line-height: 1.25;
       border-top: 2px dotted var(--line); padding-top: .7em;
     }
     .note b { color: var(--ink); }
+    .is-book .cards { gap: .5em; }
+    .is-book .cards a { padding: .5em .7em; }
     @media (max-width: 620px) { .cover-dot { display: none; } }
   </style>
 </head>
 <body>
-  <a class="skip" href="#list">Skip to resumes</a>
+  <a class="skip" href="#a">Skip to resumes</a>
 
   <header class="bar">
     <a class="bar-brand" href="#cover" aria-label="Hamzah Chairil Salim, back to the cover">
@@ -33,8 +34,8 @@
       <span class="bar-name">Hamzah Chairil Salim</span>
     </a>
     <nav class="bar-nav" aria-label="Sections">
-      <a href="#list">Resumes</a>
-      <a href="#contact">Contact</a>
+      <a href="#a" data-go="1">Resumes</a>
+      <a href="#contact" data-go="5">Contact</a>
     </nav>
   </header>
 
@@ -50,17 +51,15 @@
       <span class="band" aria-hidden="true"></span>
     </section>
 
-    <section class="face page" id="list">
-      <div class="pg-in">
+    <section class="face page" id="a">
+      <div class="pg-in dense">
         <p class="eyebrow">Resumes</p>
-        <p class="lede">Four one-page resumes, same record, written for different roles. Open the one that matches the job.</p>
         <ul class="cards fill even">
           <li>
             <a href="Resume-Hamzah-devops.pdf" target="_blank" rel="noopener">
               <img src="assets/sprites/wizard.svg" alt="" width="48" height="48">
               <h3>DevOps</h3>
               <span class="stack">Infrastructure · CI/CD · platform engineering</span>
-              <span class="pick">For platform, infrastructure and delivery roles</span>
             </a>
           </li>
           <li>
@@ -68,7 +67,6 @@
               <img src="assets/sprites/robot.svg" alt="" width="48" height="48">
               <h3>Site Reliability</h3>
               <span class="stack">Reliability · observability · operations</span>
-              <span class="pick">For reliability, monitoring and on-call roles</span>
             </a>
           </li>
           <li>
@@ -76,7 +74,6 @@
               <img src="assets/sprites/knight.svg" alt="" width="48" height="48">
               <h3>Backend</h3>
               <span class="stack">Services · APIs · systems design</span>
-              <span class="pick">For Python and backend engineering roles</span>
             </a>
           </li>
           <li>
@@ -84,11 +81,10 @@
               <img src="assets/sprites/cat.svg" alt="" width="48" height="48">
               <h3>AI Platform</h3>
               <span class="stack">LLM workloads · agent delivery · platform</span>
-              <span class="pick">For AI platform and ML infrastructure roles</span>
             </a>
           </li>
         </ul>
-        <p class="note"><b>Each file is one page.</b> If unsure which to send, the DevOps variant is the general one.</p>
+        <p class="note"><b>Each file is one page.</b> Unsure which to send? Use the DevOps one.</p>
         <p class="pg-foot"><span>Resumes</span><span>1</span></p>
       </div>
     </section>
@@ -98,7 +94,6 @@
         <p class="eyebrow">Elsewhere</p>
         <div class="fill">
           <h2>Also on the web</h2>
-          <p class="lede">The longer portfolio, plus the usual places.</p>
           <ul class="links">
             <li><span>Portfolio</span><a href="https://hamzahchairil.pages.dev/" rel="me noopener">hamzahchairil.pages.dev</a></li>
             <li><span>Email</span><a href="mailto:hamzah.chairil98@gmail.com">hamzah.chairil98@gmail.com</a></li>
@@ -115,5 +110,10 @@
       </div>
     </section>
   </main>
+
+  <p class="hint" aria-hidden="true">Scroll to open</p>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <script src="assets/book.js" defer></script>
 </body>
 </html>
