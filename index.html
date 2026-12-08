@@ -1,36 +1,119 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>Hamzah — Resume</title>
-<style>
-  :root { color-scheme: light dark; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    max-width: 42rem; margin: 0 auto; padding: 3rem 1.5rem; line-height: 1.6;
-  }
-  h1 { margin-bottom: 0.25rem; }
-  p.sub { margin-top: 0; opacity: 0.7; }
-  ul { list-style: none; padding: 0; }
-  li { margin: 1rem 0; }
-  a.resume {
-    display: block; padding: 1rem 1.25rem; border: 1px solid rgba(128,128,128,0.4);
-    border-radius: 10px; text-decoration: none; color: inherit; font-weight: 600;
-  }
-  a.resume:hover { border-color: rgba(128,128,128,0.9); }
-  a.resume span { display: block; font-weight: 400; font-size: 0.9rem; opacity: 0.7; }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hamzah Chairil Salim | Resume</title>
+  <meta name="description" content="One-page resumes for Hamzah Chairil Salim: DevOps, SRE, backend and AI platform variants. Based in South Tangerang, Indonesia.">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/sprites/hcs.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&display=swap">
+  <link rel="stylesheet" href="assets/book.css">
+  <style>
+    /* Resume list: one card per variant, PDF opens in a new tab. */
+    .cards img { grid-row: span 4; }
+    .cards .pick { font-size: .85em; color: var(--muted); }
+    .note {
+      font-size: .9em; color: var(--muted); line-height: 1.25;
+      border-top: 2px dotted var(--line); padding-top: .7em;
+    }
+    .note b { color: var(--ink); }
+    @media (max-width: 620px) { .cover-dot { display: none; } }
+  </style>
 </head>
 <body>
-<h1>Hamzah</h1>
-<p class="sub">Resume — pick the flavor that fits the role.</p>
-<ul>
-  <li><a class="resume" href="Resume-Hamzah-devops.pdf">DevOps Resume<span>Infrastructure, CI/CD, platform engineering</span></a></li>
-  <li><a class="resume" href="Resume-Hamzah-sre.pdf">SRE Resume<span>Reliability, observability, operations</span></a></li>
-  <li><a class="resume" href="Resume-Hamzah-backend.pdf">Backend Resume<span>Services, APIs, systems design</span></a></li>
-  <li><a class="resume" href="Resume-Hamzah-ai-platform.pdf">AI Platform Resume<span>LLM workloads, agent delivery, platform engineering</span></a></li>
-</ul>
+  <a class="skip" href="#list">Skip to resumes</a>
+
+  <header class="bar">
+    <a class="bar-brand" href="#cover" aria-label="Hamzah Chairil Salim, back to the cover">
+      <span class="bar-mark" aria-hidden="true">hcs</span>
+      <span class="bar-name">Hamzah Chairil Salim</span>
+    </a>
+    <nav class="bar-nav" aria-label="Sections">
+      <a href="#list">Resumes</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="book-src" id="book">
+    <section class="face cover" id="cover" aria-label="Cover">
+      <div class="cover-in">
+        <p class="cover-kicker">Resume · 2026</p>
+        <span class="cover-dot" aria-hidden="true">hcs</span>
+        <h1 class="cover-title">Hamzah<br>Chairil Salim</h1>
+        <p class="cover-sub">Pick the variant that fits the role</p>
+        <p class="cover-foot">Available now · South Tangerang, Indonesia · remote or relocation</p>
+      </div>
+      <span class="band" aria-hidden="true"></span>
+    </section>
+
+    <section class="face page" id="list">
+      <div class="pg-in">
+        <p class="eyebrow">Resumes</p>
+        <p class="lede">Four one-page resumes, same record, written for different roles. Open the one that matches the job.</p>
+        <ul class="cards fill even">
+          <li>
+            <a href="Resume-Hamzah-devops.pdf" target="_blank" rel="noopener">
+              <img src="assets/sprites/wizard.svg" alt="" width="48" height="48">
+              <h3>DevOps</h3>
+              <span class="stack">Infrastructure · CI/CD · platform engineering</span>
+              <span class="pick">For platform, infrastructure and delivery roles</span>
+            </a>
+          </li>
+          <li>
+            <a href="Resume-Hamzah-sre.pdf" target="_blank" rel="noopener">
+              <img src="assets/sprites/robot.svg" alt="" width="48" height="48">
+              <h3>Site Reliability</h3>
+              <span class="stack">Reliability · observability · operations</span>
+              <span class="pick">For reliability, monitoring and on-call roles</span>
+            </a>
+          </li>
+          <li>
+            <a href="Resume-Hamzah-backend.pdf" target="_blank" rel="noopener">
+              <img src="assets/sprites/knight.svg" alt="" width="48" height="48">
+              <h3>Backend</h3>
+              <span class="stack">Services · APIs · systems design</span>
+              <span class="pick">For Python and backend engineering roles</span>
+            </a>
+          </li>
+          <li>
+            <a href="Resume-Hamzah-ai-platform.pdf" target="_blank" rel="noopener">
+              <img src="assets/sprites/cat.svg" alt="" width="48" height="48">
+              <h3>AI Platform</h3>
+              <span class="stack">LLM workloads · agent delivery · platform</span>
+              <span class="pick">For AI platform and ML infrastructure roles</span>
+            </a>
+          </li>
+        </ul>
+        <p class="note"><b>Each file is one page.</b> If unsure which to send, the DevOps variant is the general one.</p>
+        <p class="pg-foot"><span>Resumes</span><span>1</span></p>
+      </div>
+    </section>
+
+    <section class="face page" id="contact">
+      <div class="pg-in">
+        <p class="eyebrow">Elsewhere</p>
+        <div class="fill">
+          <h2>Also on the web</h2>
+          <p class="lede">The longer portfolio, plus the usual places.</p>
+          <ul class="links">
+            <li><span>Portfolio</span><a href="https://hamzahchairil.pages.dev/" rel="me noopener">hamzahchairil.pages.dev</a></li>
+            <li><span>Email</span><a href="mailto:hamzah.chairil98@gmail.com">hamzah.chairil98@gmail.com</a></li>
+            <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/hamzah-chairil-salim/" rel="me noopener">linkedin.com/in/hamzah-chairil-salim</a></li>
+            <li><span>GitHub</span><a href="https://github.com/yoshimoriryu" rel="me noopener">github.com/yoshimoriryu</a></li>
+            <li><span>LeetCode</span><a href="https://leetcode.com/u/yoshimoriryu/" rel="me noopener">leetcode.com/u/yoshimoriryu</a></li>
+          </ul>
+          <div class="buddy" aria-hidden="true">
+            <img src="assets/sprites/robot.svg" alt="" width="84" height="84">
+            <p class="bubble">pick a resume and go. all pods are healthy.</p>
+          </div>
+        </div>
+        <p class="pg-foot"><span>The end</span><span>2</span></p>
+      </div>
+    </section>
+  </main>
 </body>
 </html>
